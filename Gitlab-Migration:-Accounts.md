@@ -4,6 +4,57 @@ Please check next to your Github account name in the following list if either:
 
 ## List of 
 
+- [ ] @AntoineDupre 
+- [ ] @CorF4
+- [ ] @DmitryKuk
+- [ ] @FPO28
+- [ ] @HEnquist
+- [ ] @HFRibeiro
+- [x] @Ingvord 
+- [ ] @JeanLucPons 
+- [ ] @NexeyaSGara 
+- [x] @abogani 
+- [x] @ajoubertza 
+- [ ] @alexElettra
+- [x] @andygotz 
+- [x] @asenchenko
+- [ ] @aureocarneiro
+- [x] @beenje
+- [ ] @chedburgh 
+- [ ] @claudio-scafuri
+- [ ] @cmft
 - [ ] @cpascual
+- [ ] @delleceste
+- [ ] @delrizzo
+- [ ] @egorbe
+- [ ] @elkinvg
+- [ ] @grm84 
+- [ ] @gscalamera 
+- [x] @guifrecuni 
+- [ ] @hardion
+- [ ] @jairomoldes 
+- [x] @jkotan
+- [ ] @josefcibulka
+- [ ] @juandesant
+- [ ] @liujin001
+- [ ] @lorenzopivetta 
+- [ ] @ltjax
+- [ ] @lzytniak
+- [ ] @mguijarr
+- [ ] @mike-a-smith
+- [ ] @mkomel
+- [x] @mliszcz
+- [ ] @nleclercq
+- [ ] @picca
+- [ ] @reszelaz
+- [ ] @sergirubio
+- [ ] @stanislaw55
+- [x] @t-b
+- [ ] @taurel
+- [ ] @tiagocoutinho
+- [ ] @tjuerges
+- [ ] @udyni
+- [ ] @vxgmichel
+
 
  
